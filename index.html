@@ -1,10 +1,9 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>MANJARES | By Manjares Emilianos</title>
+<title>MANJARES | Cantina La Emilia</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 :root{--verde:#304719;--marron:#985015;--crema:#f5f0e4;--papel:#fffdf8}
@@ -18,14 +17,18 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;background:linear-grad
 .botones{display:flex;flex-direction:column;gap:13px}
 .boton{position:relative;display:flex;align-items:center;justify-content:center;min-height:58px;padding:15px 20px;background:rgba(255,253,248,.92);border:1px solid var(--verde);border-radius:12px;color:var(--verde);text-decoration:none;font-family:inherit;cursor:pointer;font-size:15px;font-weight:600;letter-spacing:.5px;transition:all .25s ease}
 .boton:hover{background:var(--verde);color:var(--papel);border-color:var(--verde);transform:translateY(-2px)}
+.boton-destacado{background:var(--verde);color:var(--papel)}
+.boton-destacado:hover{background:#233512;color:var(--papel)}
 .medios-pago{margin-top:18px;padding:20px;border:1px solid var(--verde);border-radius:12px;background:rgba(255,253,248,.96);text-align:center}
 .medios-pago[hidden]{display:none}
 .medios-pago h2{margin-bottom:14px;font-size:15px;letter-spacing:1.5px}
 .titular{color:#666;font-size:13px;margin-bottom:6px}
-.alias{font-size:17px;font-weight:700;letter-spacing:.3px}
+.alias{font-size:18px;font-weight:700;letter-spacing:.3px;padding:8px;background:var(--crema);border-radius:8px;border:1px dashed var(--marron);color:var(--marron)}
 .copiar-alias{display:block;width:100%;min-height:48px;margin-top:14px;padding:12px 16px;border:1px solid var(--verde);border-radius:10px;background:var(--verde);color:var(--papel);font-size:14px;font-weight:700;cursor:pointer;transition:background .2s ease,color .2s ease}
-.copiar-alias:hover{background:var(--papel);color:var(--verde)}
-.estado-copia{min-height:16px;margin-top:9px;color:#555;font-size:12px}
+.copiar-alias:hover{background:#233512}
+.enviar-comprobante{display:flex;align-items:center;justify-content:center;width:100%;min-height:44px;margin-top:10px;padding:10px 16px;border:1px solid var(--marron);border-radius:10px;background:transparent;color:var(--marron);font-size:13px;font-weight:700;text-decoration:none;transition:all .2s ease}
+.enviar-comprobante:hover{background:var(--marron);color:var(--papel)}
+.estado-copia{min-height:16px;margin-top:9px;color:var(--verde);font-weight:600;font-size:12px}
 .icono{position:absolute;left:20px;font-size:19px}
 .separador{width:100%;height:1px;background:#e5ddcc;margin:38px 0 28px}
 .pie-texto{text-align:center;color:var(--marron);font-size:11px;letter-spacing:1.5px;margin-bottom:18px}
@@ -42,20 +45,24 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;background:linear-grad
     <div class="linea"></div>
 
     <div class="botones">
-        <a href="menu.html" class="boton"><span class="icono">🍽</span>Ver Menú</a>
-        <a href="https://www.instagram.com/cantinalaemilia_bymanjares" class="boton"><span class="icono">◎</span>Instagram</a>
-        <a href="https://wa.me/+5493364570013" class="boton"><span class="icono">◉</span>WhatsApp</a>
-        <a href="https://maps.app.goo.gl/L8LSXvyCG2y7V8Ka7" class="boton"><span class="icono">⌖</span>Cómo Llegar</a>
+        <a href="menu.html" class="boton boton-destacado"><span class="icono">🍽</span>Ver Menú</a>
         <button type="button" class="boton" id="abrir-medios-pago" aria-expanded="false" aria-controls="medios-pago"><span class="icono">▣</span>Medios de Pago</button>
-    </div>
+        
+        <section class="medios-pago" id="medios-pago" aria-labelledby="titulo-medios-pago" hidden>
+            <h2 id="titulo-medios-pago">Transferencia Bancaria</h2>
+            <p class="titular">Titular: Andrea Dutruel</p>
+            <p class="alias" id="alias-pago">cantina.manjares</p>
+            <button class="copiar-alias" id="copiar-alias" type="button">Copiar Alias</button>
+            <a href="https://wa.me/5493364570013?text=Hola!%20Te%20env%C3%ADo%20el%20comprobante%20de%20transferencia." target="_blank" rel="noopener noreferrer" class="enviar-comprobante">Enviar Comprobante por WhatsApp ↗</a>
+            <p class="estado-copia" id="estado-copia" role="status" aria-live="polite"></p>
+        </section>
 
-    <section class="medios-pago" id="medios-pago" aria-labelledby="titulo-medios-pago" hidden>
-        <h2 id="titulo-medios-pago">Transferencia (Enviar Comprobante)</h2>
-        <p class="titular">Titular: Andrea Dutruel</p>
-        <p class="alias" id="alias-pago">cantina.manjares</p>
-        <button class="copiar-alias" id="copiar-alias" type="button">Copiar Alias</button>
-        <p class="estado-copia" id="estado-copia" role="status" aria-live="polite"></p>
-    </section>
+        <!-- REEMPLAZÁ EL HREF DE ABAJO POR EL LINK DIRECTO A RESEÑAS DE GOOGLE BUSINESS -->
+        <a href="https://maps.app.goo.gl/L8LSXvyCG2y7V8Ka7" target="_blank" rel="noopener noreferrer" class="boton"><span class="icono">★</span>Dejanos tu Reseña</a>
+        <a href="https://wa.me/5493364570013" target="_blank" rel="noopener noreferrer" class="boton"><span class="icono">◉</span>WhatsApp / Reservas</a>
+        <a href="https://www.instagram.com/cantinalaemilia_bymanjares" target="_blank" rel="noopener noreferrer" class="boton"><span class="icono">◎</span>Instagram</a>
+        <a href="https://maps.app.goo.gl/L8LSXvyCG2y7V8Ka7" target="_blank" rel="noopener noreferrer" class="boton"><span class="icono">⌖</span>Cómo Llegar</a>
+    </div>
 
     <div class="separador"></div>
     <div class="pie-texto">UNA EXPERIENCIA PARA DISFRUTAR</div>
@@ -70,12 +77,22 @@ const botonCopiar=document.getElementById("copiar-alias");
 const textoAlias=document.getElementById("alias-pago").textContent.trim();
 const estadoCopia=document.getElementById("estado-copia");
 
+function abrirPanelPago(){
+    botonMediosPago.setAttribute("aria-expanded","true");
+    panelMediosPago.hidden=false;
+    panelMediosPago.scrollIntoView({behavior:"smooth",block:"nearest"});
+}
+
 botonMediosPago.addEventListener("click",()=>{
     const abierto=botonMediosPago.getAttribute("aria-expanded")==="true";
     botonMediosPago.setAttribute("aria-expanded",String(!abierto));
     panelMediosPago.hidden=abierto;
     if(!abierto)panelMediosPago.scrollIntoView({behavior:"smooth",block:"nearest"});
 });
+
+if(window.location.hash==="#medios-pago"){
+    abrirPanelPago();
+}
 
 botonCopiar.addEventListener("click",async()=>{
     try{
@@ -93,8 +110,9 @@ botonCopiar.addEventListener("click",async()=>{
             campo.remove();
             if(!copiado)throw new Error("No se pudo copiar");
         }
-        estadoCopia.textContent="Alias copiado";
-        botonCopiar.textContent="¡Alias copiado!";
+        estadoCopia.textContent="¡Listo! Ya podés pegarlo en tu billetera virtual.";
+        botonCopiar.textContent="✓ Alias copiado";
+        setTimeout(()=>{botonCopiar.textContent="Copiar Alias";},3000);
     }catch(error){
         estadoCopia.textContent="No se pudo copiar automáticamente. Mantené presionado el alias para copiarlo.";
     }
