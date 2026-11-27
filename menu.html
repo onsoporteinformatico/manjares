@@ -95,36 +95,230 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;background:linear-grad
 </nav>
 
 <main class="menu-grid">
-<section id="entradas" class="categoria"><h2><span class="estrella">✦</span> ENTRADAS</h2><ul class="lista"><li><span class="nombre">Empanadas</span><span class="precio" data-precio="empanadas"></span></li><li><span class="nombre">Papas fritas</span><span class="precio" data-precio="papas_fritas"></span></li><li><span class="nombre">Papas con cheddar</span><span class="precio" data-precio="papas_con_cheddar"></span></li><li><span class="nombre">Rabas</span><span class="precio" data-precio="rabas"></span></li><li><span class="nombre">Picada caliente</span><span class="precio" data-precio="picada_caliente"></span></li></ul><p class="nota">Milanesa picada, papas fritas, salchichas con salsa, bastoncitos de mozzarella, albóndigas, empanadas, patitas, aros de cebolla.</p><p class="nota"><b>COMEN 2, PICAN 3</b></p></section>
+<section id="entradas" class="categoria" data-seccion="ENTRADAS">
+  <h2><span class="estrella">✦</span> ENTRADAS</h2>
+  <ul class="lista">
+    <li><span class="nombre">Empanadas</span><span class="precio" data-precio="empanadas"></span></li>
+    <li><span class="nombre">Papas fritas</span><span class="precio" data-precio="papas_fritas"></span></li>
+    <li><span class="nombre">Papas con cheddar</span><span class="precio" data-precio="papas_con_cheddar"></span></li>
+    <li><span class="nombre">Rabas</span><span class="precio" data-precio="rabas"></span></li>
+    <li><span class="nombre">Picada caliente</span><span class="precio" data-precio="picada_caliente"></span></li>
+  </ul>
+  <p class="nota">Milanesa picada, papas fritas, salchichas con salsa, bastoncitos de mozzarella, albóndigas, empanadas, patitas, aros de cebolla.</p>
+  <p class="nota"><b>COMEN 2, PICAN 3</b></p>
+</section>
 
-<section id="sandwiches" class="categoria naranja"><h2><span class="estrella">✦</span> SANDWICHES</h2><div class="sandwich"><div class="sandwich-nombre">HAMBURGUESA</div><ul class="lista"><li><span class="nombre">Completa</span><span class="precio" data-precio="completa"></span></li><li><span class="nombre">Súper</span><span class="precio" data-precio="super"></span></li><li><span class="nombre">Manjar</span><span class="precio" data-precio="manjar"></span></li></ul></div><div class="sandwich"><div class="sandwich-nombre">LOMITO</div><ul class="lista"><li><span class="nombre">Completo</span><span class="precio" data-precio="completo"></span></li><li><span class="nombre">Súper</span><span class="precio" data-precio="super_2"></span></li><li><span class="nombre">Manjar</span><span class="precio" data-precio="manjar_2"></span></li></ul></div><div class="sandwich"><div class="sandwich-nombre">MILANESA</div><ul class="lista"><li><span class="nombre">Completo</span><span class="precio" data-precio="completo_2"></span></li><li><span class="nombre">Súper</span><span class="precio" data-precio="super_3"></span></li><li><span class="nombre">Manjar</span><span class="precio" data-precio="manjar_3"></span></li></ul></div><p class="nota"><b>COMPLETO:</b> jamón, queso, lechuga, tomate y papas.<br><b>SÚPER:</b> jamón, queso, lechuga, tomate, huevo y papas.<br><b>MANJAR:</b> cheddar, cebolla, panceta, barbacoa, huevo y papas.</p></section>
+<section id="sandwiches" class="categoria naranja">
+  <h2><span class="estrella">✦</span> SANDWICHES</h2>
+  <div class="sandwich" data-seccion="HAMBURGUESAS">
+    <div class="sandwich-nombre">HAMBURGUESA</div>
+    <ul class="lista">
+      <li><span class="nombre">Completa</span><span class="precio" data-precio="completa"></span></li>
+      <li><span class="nombre">Súper</span><span class="precio" data-precio="super"></span></li>
+      <li><span class="nombre">Manjar</span><span class="precio" data-precio="manjar"></span></li>
+    </ul>
+  </div>
+  <div class="sandwich" data-seccion="LOMITOS">
+    <div class="sandwich-nombre">LOMITO</div>
+    <ul class="lista">
+      <li><span class="nombre">Completo</span><span class="precio" data-precio="completo"></span></li>
+      <li><span class="nombre">Súper</span><span class="precio" data-precio="super"></span></li>
+      <li><span class="nombre">Manjar</span><span class="precio" data-precio="manjar"></span></li>
+    </ul>
+  </div>
+  <div class="sandwich" data-seccion="SANDWICH_MILANESA">
+    <div class="sandwich-nombre">MILANESA</div>
+    <ul class="lista">
+      <li><span class="nombre">Completo</span><span class="precio" data-precio="completo"></span></li>
+      <li><span class="nombre">Súper</span><span class="precio" data-precio="super"></span></li>
+      <li><span class="nombre">Manjar</span><span class="precio" data-precio="manjar"></span></li>
+    </ul>
+  </div>
+  <p class="nota"><b>COMPLETO:</b> jamón, queso, lechuga, tomate y papas.<br><b>SÚPER:</b> jamón, queso, lechuga, tomate, huevo y papas.<br><b>MANJAR:</b> cheddar, cebolla, panceta, barbacoa, huevo y papas.</p>
+</section>
 
-<section id="minutas" class="categoria"><h2><span class="estrella">✦</span> MINUTAS</h2><ul class="lista"><li><span class="nombre">Milanesa con papas</span><span class="precio" data-precio="milanesa_con_papas"></span></li><li><span class="nombre">Milanesa napolitana con papas</span><span class="precio" data-precio="milanesa_napolitana_con_papas"></span></li><li><span class="nombre">Suprema con papas</span><span class="precio" data-precio="suprema_con_papas"></span></li><li><span class="nombre">Suprema napolitana con papas</span><span class="precio" data-precio="suprema_napolitana_con_papas"></span></li><li><span class="nombre">Tortilla de papas</span><span class="precio" data-precio="tortilla_de_papas"></span></li><li><span class="nombre">Omelette jamón y queso</span><span class="precio" data-precio="omelette_jamon_y_queso"></span></li><li><span class="nombre">Carlito tostado</span><span class="precio" data-precio="carlito_tostado"></span></li><li><span class="nombre">Carlito tostado de pollo</span><span class="precio" data-precio="carlito_tostado_de_pollo"></span></li></ul></section>
+<section id="minutas" class="categoria" data-seccion="MINUTAS">
+  <h2><span class="estrella">✦</span> MINUTAS</h2>
+  <ul class="lista">
+    <li><span class="nombre">Milanesa con papas</span><span class="precio" data-precio="milanesa_con_papas"></span></li>
+    <li><span class="nombre">Milanesa napolitana con papas</span><span class="precio" data-precio="milanesa_napolitana_con_papas"></span></li>
+    <li><span class="nombre">Suprema con papas</span><span class="precio" data-precio="suprema_con_papas"></span></li>
+    <li><span class="nombre">Suprema napolitana con papas</span><span class="precio" data-precio="suprema_napolitana_con_papas"></span></li>
+    <li><span class="nombre">Tortilla de papas</span><span class="precio" data-precio="tortilla_de_papas"></span></li>
+    <li><span class="nombre">Omelette jamón y queso</span><span class="precio" data-precio="omelette_jamon_y_queso"></span></li>
+    <li><span class="nombre">Carlito tostado</span><span class="precio" data-precio="carlito_tostado"></span></li>
+    <li><span class="nombre">Carlito tostado de pollo</span><span class="precio" data-precio="carlito_tostado_de_pollo"></span></li>
+  </ul>
+</section>
 
-<section id="pizzas" class="categoria"><h2><span class="estrella">✦</span> PIZZANESAS</h2><p class="detalle">CON PAPAS · MEDIA / ENTERA</p><ul class="lista"><li><span class="nombre">Especial</span><span class="precio" data-precio="especial"></span></li><li><span class="nombre">Verdeo</span><span class="precio" data-precio="verdeo"></span></li><li><span class="nombre">Napolitana</span><span class="precio" data-precio="napolitana"></span></li><li><span class="nombre">Cuatro quesos</span><span class="precio" data-precio="cuatro_quesos"></span></li><li><span class="nombre">Manjar</span><span class="precio" data-precio="manjar_4"></span></li></ul><div class="seccion-menor"><h2><span class="estrella">✦</span> PIZZAS</h2><p class="detalle">4 PORC. / 8 PORC.</p><ul class="lista"><li><span class="nombre">Muzzarella</span><span class="precio" data-precio="muzzarella"></span></li><li><span class="nombre">Especial</span><span class="precio" data-precio="especial_2"></span></li><li><span class="nombre">Napolitana</span><span class="precio" data-precio="napolitana_2"></span></li><li><span class="nombre">Palmitos</span><span class="precio" data-precio="palmitos"></span></li><li><span class="nombre">Rúcula</span><span class="precio" data-precio="rucula"></span></li><li><span class="nombre">Fugazza</span><span class="precio" data-precio="fugazza"></span></li><li><span class="nombre">Roquefort</span><span class="precio" data-precio="roquefort"></span></li><li><span class="nombre">Cuatro quesos</span><span class="precio" data-precio="cuatro_quesos_2"></span></li><li><span class="nombre">Pollo</span><span class="precio" data-precio="pollo"></span></li></ul></div></section>
+<section id="pizzas" class="categoria">
+  <div data-seccion="PIZZANESAS">
+    <h2><span class="estrella">✦</span> PIZZANESAS</h2>
+    <p class="detalle">CON PAPAS · MEDIA / ENTERA</p>
+    <ul class="lista">
+      <li><span class="nombre">Especial</span><span class="precio" data-precio="especial"></span></li>
+      <li><span class="nombre">Verdeo</span><span class="precio" data-precio="verdeo"></span></li>
+      <li><span class="nombre">Napolitana</span><span class="precio" data-precio="napolitana"></span></li>
+      <li><span class="nombre">Cuatro quesos</span><span class="precio" data-precio="cuatro_quesos"></span></li>
+      <li><span class="nombre">Manjar</span><span class="precio" data-precio="manjar"></span></li>
+    </ul>
+  </div>
+  <div class="seccion-menor" data-seccion="PIZZAS">
+    <h2><span class="estrella">✦</span> PIZZAS</h2>
+    <p class="detalle">4 PORC. / 8 PORC.</p>
+    <ul class="lista">
+      <li><span class="nombre">Muzzarella</span><span class="precio" data-precio="muzzarella"></span></li>
+      <li><span class="nombre">Especial</span><span class="precio" data-precio="especial"></span></li>
+      <li><span class="nombre">Napolitana</span><span class="precio" data-precio="napolitana"></span></li>
+      <li><span class="nombre">Palmitos</span><span class="precio" data-precio="palmitos"></span></li>
+      <li><span class="nombre">Rúcula</span><span class="precio" data-precio="rucula"></span></li>
+      <li><span class="nombre">Fugazza</span><span class="precio" data-precio="fugazza"></span></li>
+      <li><span class="nombre">Roquefort</span><span class="precio" data-precio="roquefort"></span></li>
+      <li><span class="nombre">Cuatro quesos</span><span class="precio" data-precio="cuatro_quesos"></span></li>
+      <li><span class="nombre">Pollo</span><span class="precio" data-precio="pollo"></span></li>
+    </ul>
+  </div>
+</section>
 
-<section id="pastas" class="categoria naranja"><h2><span class="estrella">✦</span> PASTAS</h2><p class="detalle">SALEN CON FILETTO, CREMA O MIXTA</p><ul class="lista"><li><span class="nombre">Ravioles</span><span class="precio" data-precio="ravioles"></span></li><li><span class="nombre">Sorrentinos</span><span class="precio" data-precio="sorrentinos"></span></li><li><span class="nombre">Canelones</span><span class="precio" data-precio="canelones"></span></li><li><span class="nombre">Lasagna</span><span class="precio" data-precio="lasagna"></span></li><li><span class="nombre">Tallarines</span><span class="precio" data-precio="tallarines"></span></li><li><span class="nombre">Ñoquis</span><span class="precio" data-precio="noquis"></span></li></ul><div class="seccion-menor"><h3>SALSAS</h3><ul class="lista"><li><span class="nombre">Bolognesa</span><span class="precio" data-precio="bolognesa"></span></li><li><span class="nombre">Estofado</span><span class="precio" data-precio="estofado"></span></li><li><span class="nombre">Cuatro Quesos</span><span class="precio" data-precio="4_quesos"></span></li><li><span class="nombre">Parissiene</span><span class="precio" data-precio="parissiene"></span></li></ul></div><div class="seccion-menor"><h3>MENÚ KIDS</h3><p class="detalle">INCLUYE BEBIDA Y HELADO</p><ul class="lista"><li><span class="nombre">Hamburguesa con queso y papas</span><span class="precio" data-precio="hamburguesa_con_queso_y_papas"></span></li><li><span class="nombre">Patitas de pollo con papas</span><span class="precio" data-precio="patitas_de_pollo_con_papas"></span></li><li><span class="nombre">Milanesa con fideos</span><span class="precio" data-precio="milanesa_con_fideos"></span></li></ul></div></section>
+<section id="pastas" class="categoria naranja">
+  <div data-seccion="PASTAS">
+    <h2><span class="estrella">✦</span> PASTAS</h2>
+    <p class="detalle">SALEN CON FILETTO, CREMA O MIXTA</p>
+    <ul class="lista">
+      <li><span class="nombre">Ravioles</span><span class="precio" data-precio="ravioles"></span></li>
+      <li><span class="nombre">Sorrentinos</span><span class="precio" data-precio="sorrentinos"></span></li>
+      <li><span class="nombre">Canelones</span><span class="precio" data-precio="canelones"></span></li>
+      <li><span class="nombre">Lasagna</span><span class="precio" data-precio="lasagna"></span></li>
+      <li><span class="nombre">Tallarines</span><span class="precio" data-precio="tallarines"></span></li>
+      <li><span class="nombre">Ñoquis</span><span class="precio" data-precio="noquis"></span></li>
+    </ul>
+  </div>
+  <div class="seccion-menor" data-seccion="SALSAS">
+    <h3>SALSAS</h3>
+    <ul class="lista">
+      <li><span class="nombre">Bolognesa</span><span class="precio" data-precio="bolognesa"></span></li>
+      <li><span class="nombre">Estofado</span><span class="precio" data-precio="estofado"></span></li>
+      <li><span class="nombre">Cuatro Quesos</span><span class="precio" data-precio="cuatro_quesos"></span></li>
+      <li><span class="nombre">Parissiene</span><span class="precio" data-precio="parissiene"></span></li>
+    </ul>
+  </div>
+  <div class="seccion-menor" data-seccion="MENU_KIDS">
+    <h3>MENÚ KIDS</h3>
+    <p class="detalle">INCLUYE BEBIDA Y HELADO</p>
+    <ul class="lista">
+      <li><span class="nombre">Hamburguesa con queso y papas</span><span class="precio" data-precio="hamburguesa_con_queso_y_papas"></span></li>
+      <li><span class="nombre">Patitas de pollo con papas</span><span class="precio" data-precio="patitas_de_pollo_con_papas"></span></li>
+      <li><span class="nombre">Milanesa con fideos</span><span class="precio" data-precio="milanesa_con_fideos"></span></li>
+    </ul>
+  </div>
+</section>
 
-<section id="platos" class="categoria"><h2><span class="estrella">✦</span> PLATOS ELABORADOS</h2><div class="subhead">LOMOS</div><ul class="lista"><li><span class="nombre">Al champignon</span><span class="precio" data-precio="al_champignon"></span></li><li><span class="nombre">A la pimienta</span><span class="precio" data-precio="a_la_pimienta"></span></li><li><span class="nombre">A la Emilia</span><span class="precio" data-precio="a_la_emilia"></span></li></ul><div class="subhead">POLLOS</div><ul class="lista"><li><span class="nombre">Al champignon</span><span class="precio" data-precio="al_champignon_2"></span></li><li><span class="nombre">Al verdeo</span><span class="precio" data-precio="al_verdeo"></span></li><li><span class="nombre">A la Emilia</span><span class="precio" data-precio="a_la_emilia_2"></span></li><li><span class="nombre">A la brasilera</span><span class="precio" data-precio="a_la_brasilera"></span></li></ul><p class="nota">Todos salen con papas o puré.</p><div class="subhead">PESCADOS</div><ul class="lista"><li><span class="nombre">Merluza con puré</span><span class="precio" data-precio="merluza_con_pure"></span></li><li><span class="nombre">Calamares leonesa con papas</span><span class="precio" data-precio="calamares_leonesa_con_papas"></span></li><li><span class="nombre">Calamares Indianapolis con puré duquesa</span><span class="precio" data-precio="calamares_indianapolis_con_pure_duquesa"></span></li><li><span class="nombre">Langostinos al ajillo con puré</span><span class="precio" data-precio="langostinos_al_ajillo_con_pure"></span></li></ul></section>
+<section id="platos" class="categoria">
+  <h2><span class="estrella">✦</span> PLATOS ELABORADOS</h2>
+  <div data-seccion="PLATOS_LOMOS">
+    <div class="subhead">LOMOS</div>
+    <ul class="lista">
+      <li><span class="nombre">Al champignon</span><span class="precio" data-precio="al_champignon"></span></li>
+      <li><span class="nombre">A la pimienta</span><span class="precio" data-precio="a_la_pimienta"></span></li>
+      <li><span class="nombre">A la Emilia</span><span class="precio" data-precio="a_la_emilia"></span></li>
+    </ul>
+  </div>
+  <div data-seccion="PLATOS_POLLOS">
+    <div class="subhead">POLLOS</div>
+    <ul class="lista">
+      <li><span class="nombre">Al champignon</span><span class="precio" data-precio="al_champignon"></span></li>
+      <li><span class="nombre">Al verdeo</span><span class="precio" data-precio="al_verdeo"></span></li>
+      <li><span class="nombre">A la Emilia</span><span class="precio" data-precio="a_la_emilia"></span></li>
+      <li><span class="nombre">A la brasilera</span><span class="precio" data-precio="a_la_brasilera"></span></li>
+    </ul>
+    <p class="nota">Todos salen con papas o puré.</p>
+  </div>
+  <div data-seccion="PLATOS_PESCADOS">
+    <div class="subhead">PESCADOS</div>
+    <ul class="lista">
+      <li><span class="nombre">Merluza con puré</span><span class="precio" data-precio="merluza_con_pure"></span></li>
+      <li><span class="nombre">Calamares leonesa con papas</span><span class="precio" data-precio="calamares_leonesa_con_papas"></span></li>
+      <li><span class="nombre">Calamares Indianapolis con puré duquesa</span><span class="precio" data-precio="calamares_indianapolis_con_pure_duquesa"></span></li>
+      <li><span class="nombre">Langostinos al ajillo con puré</span><span class="precio" data-precio="langostinos_al_ajillo_con_pure"></span></li>
+    </ul>
+  </div>
+</section>
 </main>
 
 <section id="bebidas" class="inferior">
-<div class="categoria"><h2><span class="estrella">✦</span> BEBIDAS SIN ALCOHOL</h2><ul class="lista"><li><span class="nombre">Gaseosa 500ml</span><span class="precio" data-precio="gaseosa_500_ml"></span></li><li><span class="nombre">Gaseosa 1.5lt</span><span class="precio" data-precio="gaseosa_1_5_l"></span></li><li><span class="nombre">Agua 1.5lt</span><span class="precio" data-precio="agua_1_5_l"></span></li><li><span class="nombre">Agua saborizada 1.5lt</span><span class="precio" data-precio="agua_saborizada_1_5_l"></span></li></ul></div>
+<div class="categoria" data-seccion="BEBIDAS_SIN_ALCOHOL">
+  <h2><span class="estrella">✦</span> BEBIDAS SIN ALCOHOL</h2>
+  <ul class="lista">
+    <li><span class="nombre">Gaseosa 500ml</span><span class="precio" data-precio="gaseosa_500_ml"></span></li>
+    <li><span class="nombre">Gaseosa 1.5lt</span><span class="precio" data-precio="gaseosa_1_5_l"></span></li>
+    <li><span class="nombre">Agua 1.5lt</span><span class="precio" data-precio="agua_1_5_l"></span></li>
+    <li><span class="nombre">Agua saborizada 1.5lt</span><span class="precio" data-precio="agua_saborizada_1_5_l"></span></li>
+  </ul>
+</div>
 
-<div class="categoria naranja" id="vinos"><h2><span class="estrella">✦</span> VINOS</h2>
-<ul class="lista">
-<li><span class="nombre">De la casa</span><span class="precio" data-precio="vino_de_la_casa"></span></li>
-<li><span class="nombre">Otro loco más</span><span class="precio" data-precio="otro_loco_mas"></span></li>
-<li><span class="nombre">Trumpeter</span><span class="precio" data-precio="trumpeter"></span></li>
-<li><span class="nombre">Cordero con piel</span><span class="precio" data-precio="cordero_con_piel"></span></li>
-<li><span class="nombre">Portillo</span><span class="precio" data-precio="portillo"></span></li>
-<li><span class="nombre">Santa Julia dulce</span><span class="precio" data-precio="santa_julia_dulce"></span></li>
-<li><span class="nombre">Vino 3/8</span><span class="precio" data-precio="vino_3_8"></span></li>
-</ul></div>
+<div class="categoria naranja" id="vinos" data-seccion="VINOS">
+  <h2><span class="estrella">✦</span> VINOS</h2>
+  <ul class="lista">
+    <li><span class="nombre">De la casa</span><span class="precio" data-precio="vino_de_la_casa"></span></li>
+    <li><span class="nombre">Otro loco más</span><span class="precio" data-precio="otro_loco_mas"></span></li>
+    <li><span class="nombre">Trumpeter</span><span class="precio" data-precio="trumpeter"></span></li>
+    <li><span class="nombre">Cordero con piel</span><span class="precio" data-precio="cordero_con_piel"></span></li>
+    <li><span class="nombre">Portillo</span><span class="precio" data-precio="portillo"></span></li>
+    <li><span class="nombre">Santa Julia dulce</span><span class="precio" data-precio="santa_julia_dulce"></span></li>
+    <li><span class="nombre">Vino 3/8</span><span class="precio" data-precio="vino_3_8"></span></li>
+  </ul>
+</div>
 
-<div class="categoria naranja"><h2><span class="estrella">✦</span> CERVEZAS</h2><ul class="lista"><li><span class="nombre">Brahma / Quilmes 1lt</span><span class="precio" data-precio="brahma_quilmes_1_l"></span></li><li><span class="nombre">Andes 1lt</span><span class="precio" data-precio="andes_1_l"></span></li><li><span class="nombre">Stella 1lt</span><span class="precio" data-precio="stella_1_l"></span></li><li><span class="nombre">Lata</span><span class="precio" data-precio="lata"></span></li></ul><div id="postres" class="seccion-menor"><h2><span class="estrella">✦</span> POSTRES</h2><ul class="lista"><li><span class="nombre">Bombón suizo</span><span class="precio" data-precio="bombon_suizo"></span></li><li><span class="nombre">Bombón escocés</span><span class="precio" data-precio="bombon_escoces"></span></li><li><span class="nombre">Budín de pan</span><span class="precio" data-precio="budin_de_pan"></span></li><li><span class="nombre">Flan casero</span><span class="precio" data-precio="flan_casero"></span></li><li><span class="nombre">Postre flor de delicias</span><span class="precio" data-precio="postre_flor_de_delicias"></span></li></ul></div></div>
+<div class="categoria naranja">
+  <div data-seccion="CERVEZAS">
+    <h2><span class="estrella">✦</span> CERVEZAS</h2>
+    <ul class="lista">
+      <li><span class="nombre">Brahma / Quilmes 1lt</span><span class="precio" data-precio="brahma_quilmes_1_l"></span></li>
+      <li><span class="nombre">Andes 1lt</span><span class="precio" data-precio="andes_1_l"></span></li>
+      <li><span class="nombre">Stella 1lt</span><span class="precio" data-precio="stella_1_l"></span></li>
+      <li><span class="nombre">Lata</span><span class="precio" data-precio="lata"></span></li>
+    </ul>
+  </div>
+  <div id="postres" class="seccion-menor" data-seccion="POSTRES">
+    <h2><span class="estrella">✦</span> POSTRES</h2>
+    <ul class="lista">
+      <li><span class="nombre">Bombón suizo</span><span class="precio" data-precio="bombon_suizo"></span></li>
+      <li><span class="nombre">Bombón escocés</span><span class="precio" data-precio="bombon_escoces"></span></li>
+      <li><span class="nombre">Budín de pan</span><span class="precio" data-precio="budin_de_pan"></span></li>
+      <li><span class="nombre">Flan casero</span><span class="precio" data-precio="flan_casero"></span></li>
+      <li><span class="nombre">Postre flor de delicias</span><span class="precio" data-precio="postre_flor_de_delicias"></span></li>
+    </ul>
+  </div>
+</div>
 
-<div class="categoria"><h2><span class="estrella">✦</span> APERITIVOS</h2><div class="dos-col"><ul class="lista"><li><span class="nombre">Fernet</span><span class="precio" data-precio="fernet"></span></li><li><span class="nombre">Gancia</span><span class="precio" data-precio="gancia"></span></li><li><span class="nombre">Campari</span><span class="precio" data-precio="campari"></span></li></ul><ul class="lista"><li><span class="nombre">Gin tonic</span><span class="precio" data-precio="gin_tonic"></span></li><li><span class="nombre">Cinzano</span><span class="precio" data-precio="cinzano"></span></li><li><span class="nombre">Whisky</span><span class="precio" data-precio="whisky"></span></li></ul></div><div class="seccion-menor"><h2><span class="estrella">✦</span> CAFETERÍA</h2><ul class="lista"><li><span class="nombre">Café</span><span class="precio" data-precio="cafe"></span></li><li><span class="nombre">Café jarrita</span><span class="precio" data-precio="cafe_jarrita"></span></li><li><span class="nombre">Cortado</span><span class="precio" data-precio="cortado"></span></li><li><span class="nombre">Lágrima</span><span class="precio" data-precio="lagrima"></span></li><li><span class="nombre">Café con leche</span><span class="precio" data-precio="cafe_con_leche"></span></li><li><span class="nombre">Té</span><span class="precio" data-precio="te"></span></li></ul></div></div>
+<div class="categoria">
+  <div data-seccion="APERITIVOS">
+    <h2><span class="estrella">✦</span> APERITIVOS</h2>
+    <div class="dos-col">
+      <ul class="lista">
+        <li><span class="nombre">Fernet</span><span class="precio" data-precio="fernet"></span></li>
+        <li><span class="nombre">Gancia</span><span class="precio" data-precio="gancia"></span></li>
+        <li><span class="nombre">Campari</span><span class="precio" data-precio="campari"></span></li>
+      </ul>
+      <ul class="lista">
+        <li><span class="nombre">Gin tonic</span><span class="precio" data-precio="gin_tonic"></span></li>
+        <li><span class="nombre">Cinzano</span><span class="precio" data-precio="cinzano"></span></li>
+        <li><span class="nombre">Whisky</span><span class="precio" data-precio="whisky"></span></li>
+      </ul>
+    </div>
+  </div>
+  <div class="seccion-menor" data-seccion="CAFETERIA">
+    <h2><span class="estrella">✦</span> CAFETERÍA</h2>
+    <ul class="lista">
+      <li><span class="nombre">Café</span><span class="precio" data-precio="cafe"></span></li>
+      <li><span class="nombre">Café jarrita</span><span class="precio" data-precio="cafe_jarrita"></span></li>
+      <li><span class="nombre">Cortado</span><span class="precio" data-precio="cortado"></span></li>
+      <li><span class="nombre">Lágrima</span><span class="precio" data-precio="lagrima"></span></li>
+      <li><span class="nombre">Café con leche</span><span class="precio" data-precio="cafe_con_leche"></span></li>
+      <li><span class="nombre">Té</span><span class="precio" data-precio="te"></span></li>
+    </ul>
+  </div>
+</div>
 </section>
 
 <section class="reparto"><strong>RESERVAS Y DELIVERY · 3364570013</strong><br>Puerto Argentino 144 · La Emilia</section>
@@ -140,110 +334,190 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;background:linear-grad
 
 <script>
 /*
-  INSTRUCCIONES PARA EDITAR PRECIOS (SOLO SE VEN EN EL CÓDIGO, NO EN LA PÁGINA)
-  Cambiá únicamente los valores entre comillas.
-  Ejemplo: "empanadas": "2500"
-  Para productos con dos tamaños: "especial": "5000 / 8500"
-  Si dejás "" entre comillas, mostrará "Consultar".
+  ===================================================================
+  GUÍA PARA EDITAR PRECIOS
+  - Cambiá únicamente los números entre comillas.
+  - Ejemplo: "empanadas": "3000"
+  - Si dejás "" vacío entre comillas, en el menú dirá "Consultar".
+  ===================================================================
 */
 const PRECIOS_MENU = {
-  "empanadas": "3000",
-  "papas_fritas": "7000",
-  "papas_con_cheddar": "9500",
-  "rabas": "17500",
-  "picada_caliente": "30000",
-  "completa": "11000",
-  "super": "11500",
-  "manjar": "12000",
-  "completo": "17500",
-  "super_2": "18000",
-  "manjar_2": "19000",
-  "completo_2": "16500",
-  "super_3": "17500",
-  "manjar_3": "18000",
-  "milanesa_con_papas": "15000",
-  "milanesa_napolitana_con_papas": "17000",
-  "suprema_con_papas": "15000",
-  "suprema_napolitana_con_papas": "17000",
-  "tortilla_de_papas": "9500",
-  "omelette_jamon_y_queso": "8000",
-  "carlito_tostado": "8500",
-  "carlito_tostado_de_pollo": "10500",
-  "especial": "18500 / 29000",
-  "verdeo": "18500 / 29000",
-  "napolitana": "18500 / 29000",
-  "cuatro_quesos": "19500 / 30000",
-  "manjar_4": "19500 / 30000",
-  "muzzarella": "8500 / 15000",
-  "especial_2": "9500 / 18000",
-  "napolitana_2": "9500 / 18000",
-  "palmitos": "10500 / 18500",
-  "rucula": "10000 / 18500",
-  "fugazza": "9500 / 18500",
-  "roquefort": "10000 / 18500",
-  "cuatro_quesos_2": "10500 / 19000",
-  "pollo": "10500 / 19000",
-  "ravioles": "13500",
-  "sorrentinos": "13500",
-  "canelones": "14000",
-  "lasagna": "14000",
-  "tallarines": "13500",
-  "noquis": "13500",
-  "bolognesa": "4000",
-  "estofado": "7000",
-  "4_quesos": "4500",
-  "parissiene": "4500",
-  "hamburguesa_con_queso_y_papas": "",
-  "patitas_de_pollo_con_papas": "",
-  "milanesa_con_fideos": "",
-  "al_champignon": "24500",
-  "a_la_pimienta": "24500",
-  "a_la_emilia": "24500",
-  "al_champignon_2": "19000",
-  "al_verdeo": "19000",
-  "a_la_emilia_2": "19000",
-  "a_la_brasilera": "19000",
-  "merluza_con_pure": "15000",
-  "calamares_leonesa_con_papas": "19000",
-  "calamares_indianapolis_con_pure_duquesa": "19000",
-  "langostinos_al_ajillo_con_pure": "",
-  "gaseosa_500_ml": "3000",
-  "gaseosa_1_5_l": "6000",
-  "agua_1_5_l": "4000",
-  "agua_saborizada_1_5_l": "6000",
-  "brahma_quilmes_1_l": "6500",
-  "andes_1_l": "7500",
-  "stella_1_l": "9500",
-  "lata": "",
-  "bombon_suizo": "5500",
-  "bombon_escoces": "5500",
-  "budin_de_pan": "5500",
-  "flan_casero": "5500",
-  "postre_flor_de_delicias": "7000",
-  "fernet": "6000",
-  "gancia": "6000",
-  "campari": "6000",
-  "gin_tonic": "6000",
-  "cinzano": "6000",
-  "whisky": "4500",
-  "cafe": "2000",
-  "cafe_jarrita": "2500",
-  "cortado": "2500",
-  "lagrima": "3000",
-  "cafe_con_leche": "3500",
-  "te": "2000",
-  "vino_de_la_casa": "",
-  "otro_loco_mas": "8000",
-  "trumpeter": "",
-  "cordero_con_piel": "9000",
-  "portillo": "8000",
-  "santa_julia_dulce": "9500",
-  "vino_3_8": "5800"
+
+  // --- 1. ENTRADAS ---
+  ENTRADAS: {
+    "empanadas": "3000",
+    "papas_fritas": "7000",
+    "papas_con_cheddar": "9500",
+    "rabas": "17500",
+    "picada_caliente": "30000"
+  },
+
+  // --- 2. SANDWICHES: HAMBURGUESAS ---
+  HAMBURGUESAS: {
+    "completa": "11000",
+    "super": "11500",
+    "manjar": "12000"
+  },
+
+  // --- 3. SANDWICHES: LOMITOS ---
+  LOMITOS: {
+    "completo": "17500",
+    "super": "18000",
+    "manjar": "19000"
+  },
+
+  // --- 4. SANDWICHES: MILANESA ---
+  SANDWICH_MILANESA: {
+    "completo": "16500",
+    "super": "17500",
+    "manjar": "18000"
+  },
+
+  // --- 5. MINUTAS ---
+  MINUTAS: {
+    "milanesa_con_papas": "15000",
+    "milanesa_napolitana_con_papas": "17000",
+    "suprema_con_papas": "15000",
+    "suprema_napolitana_con_papas": "17000",
+    "tortilla_de_papas": "9500",
+    "omelette_jamon_y_queso": "8000",
+    "carlito_tostado": "8500",
+    "carlito_tostado_de_pollo": "10500"
+  },
+
+  // --- 6. PIZZANESAS (Media / Entera) ---
+  PIZZANESAS: {
+    "especial": "18500 / 29000",
+    "verdeo": "18500 / 29000",
+    "napolitana": "18500 / 29000",
+    "cuatro_quesos": "19500 / 30000",
+    "manjar": "19500 / 30000"
+  },
+
+  // --- 7. PIZZAS (4 Porc. / 8 Porc.) ---
+  PIZZAS: {
+    "muzzarella": "8500 / 15000",
+    "especial": "9500 / 18000",
+    "napolitana": "9500 / 18000",
+    "palmitos": "10500 / 18500",
+    "rucula": "10000 / 18500",
+    "fugazza": "9500 / 18500",
+    "roquefort": "10000 / 18500",
+    "cuatro_quesos": "10500 / 19000",
+    "pollo": "10500 / 19000"
+  },
+
+  // --- 8. PASTAS ---
+  PASTAS: {
+    "ravioles": "13500",
+    "sorrentinos": "13500",
+    "canelones": "14000",
+    "lasagna": "14000",
+    "tallarines": "13500",
+    "noquis": "13500"
+  },
+
+  // --- 9. SALSAS ---
+  SALSAS: {
+    "bolognesa": "4000",
+    "estofado": "7000",
+    "cuatro_quesos": "4500",
+    "parissiene": "4500"
+  },
+
+  // --- 10. MENÚ KIDS ---
+  MENU_KIDS: {
+    "hamburguesa_con_queso_y_papas": "",
+    "patitas_de_pollo_con_papas": "",
+    "milanesa_con_fideos": ""
+  },
+
+  // --- 11. PLATOS: LOMOS ---
+  PLATOS_LOMOS: {
+    "al_champignon": "24500",
+    "a_la_pimienta": "24500",
+    "a_la_emilia": "24500"
+  },
+
+  // --- 12. PLATOS: POLLOS ---
+  PLATOS_POLLOS: {
+    "al_champignon": "19000",
+    "al_verdeo": "19000",
+    "a_la_emilia": "19000",
+    "a_la_brasilera": "19000"
+  },
+
+  // --- 13. PLATOS: PESCADOS ---
+  PLATOS_PESCADOS: {
+    "merluza_con_pure": "15000",
+    "calamares_leonesa_con_papas": "19000",
+    "calamares_indianapolis_con_pure_duquesa": "19000",
+    "langostinos_al_ajillo_con_pure": ""
+  },
+
+  // --- 14. BEBIDAS SIN ALCOHOL ---
+  BEBIDAS_SIN_ALCOHOL: {
+    "gaseosa_500_ml": "3000",
+    "gaseosa_1_5_l": "6000",
+    "agua_1_5_l": "4000",
+    "agua_saborizada_1_5_l": "6000"
+  },
+
+  // --- 15. VINOS ---
+  VINOS: {
+    "vino_de_la_casa": "",
+    "otro_loco_mas": "8000",
+    "trumpeter": "",
+    "cordero_con_piel": "9000",
+    "portillo": "8000",
+    "santa_julia_dulce": "9500",
+    "vino_3_8": "5800"
+  },
+
+  // --- 16. CERVEZAS ---
+  CERVEZAS: {
+    "brahma_quilmes_1_l": "6500",
+    "andes_1_l": "7500",
+    "stella_1_l": "9500",
+    "lata": ""
+  },
+
+  // --- 17. POSTRES ---
+  POSTRES: {
+    "bombon_suizo": "5500",
+    "bombon_escoces": "5500",
+    "budin_de_pan": "5500",
+    "flan_casero": "5500",
+    "postre_flor_de_delicias": "7000"
+  },
+
+  // --- 18. APERITIVOS ---
+  APERITIVOS: {
+    "fernet": "6000",
+    "gancia": "6000",
+    "campari": "6000",
+    "gin_tonic": "6000",
+    "cinzano": "6000",
+    "whisky": "4500"
+  },
+
+  // --- 19. CAFETERÍA ---
+  CAFETERIA: {
+    "cafe": "2000",
+    "cafe_jarrita": "2500",
+    "cortado": "2500",
+    "lagrima": "3000",
+    "cafe_con_leche": "3500",
+    "te": "2000"
+  }
+
 };
 
 document.querySelectorAll("[data-precio]").forEach(elemento => {
+  const seccion = elemento.closest("[data-seccion]")?.dataset.seccion;
   const clave = elemento.dataset.precio;
-  const valor = (PRECIOS_MENU[clave] || "").trim();
+  const valor = (PRECIOS_MENU[seccion]?.[clave] || "").trim();
+
   if (valor) {
     elemento.textContent = "$ " + valor;
   } else {
